@@ -1,0 +1,88 @@
+=== Derman Nöbetçi Eczane Kutusu ===
+Contributors: dermanlife
+Tags: nöbetçi eczane, eczane, pharmacy, turkey, widget
+Requires at least: 6.1
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Today's on-duty pharmacies (nöbetçi eczaneler) for a district in Turkey, served by derman.life. Block, shortcode and widget.
+
+== Description ==
+
+**Türkçe**
+
+Sitenize seçtiğiniz ilçenin bugünkü nöbetçi eczane listesini ekler. Liste derman.life'tan gelir ve her gün kendiliğinden güncellenir; sizin bir şey yazmanız gerekmez.
+
+* Blok: "Nöbetçi Eczane Kutusu" bloğunu ekleyin, il / ilçe seçin.
+* Kısa kod: `[derman_nobetci il="istanbul" ilce="sariyer"]`
+* Klasik bileşen (widget): Görünüm > Bileşenler > "Nöbetçi Eczane Kutusu".
+
+Kutu, derman.life/kutu sayfasındaki kodun aynısını üretir: derman.life'tan yüklenen bir iframe ve altında "Tüm liste →" bağlantısı. Kutu ücretsizdir. Eklenti çerez kullanmaz, izleme ya da harici betik eklemez, sitenizden veri göndermez.
+
+Kutunun görünmesi için Ayarlar > Nöbetçi Eczane Kutusu sayfasında kutunun kullanım koşullarını okuyup kabul etmeniz gerekir. Kabul edilmeden sitenizde hiçbir şey gösterilmez.
+
+Derman bağımsız bir uygulamadır, eczane değildir; listedeki eczanelerle, eczacı odaları ya da Sağlık Bakanlığı ile bağı yoktur. Nöbet listesini eczacı odaları belirler; gitmeden önce eczaneyi arayın. Acil durumda 112.
+
+**English**
+
+Adds today's on-duty pharmacy list for a chosen district in Turkey to your site. The list comes from derman.life and updates itself every day.
+
+* Block: add the "Nöbetçi Eczane Kutusu" block and pick a province / district.
+* Shortcode: `[derman_nobetci il="istanbul" ilce="sariyer"]`
+* Classic widget: Appearance > Widgets > "Nöbetçi Eczane Kutusu".
+
+The plugin outputs the same embed code published on derman.life/kutu: an iframe loaded from derman.life and, under it, a "Tüm liste →" ("Full list") link. The box is free. The plugin sets no cookies, adds no tracking or third-party scripts and sends no data from your site.
+
+The box is shown only after you read and accept the box terms on Settings > Nöbetçi Eczane Kutusu. Until then nothing is displayed on your site.
+
+Derman is an independent app, not a pharmacy, and has no link to the listed pharmacies, pharmacists' chambers or the Ministry of Health. Duty lists are set by pharmacists' chambers; call the pharmacy before going. In an emergency call 112.
+
+== External services ==
+
+This plugin embeds content from derman.life, a service run by Derman, to show the on-duty pharmacy list.
+
+* What: an iframe loading `https://derman.life/kutu/<il>/<ilce>`, and a plain link to `https://derman.life/nobetci-eczane/<il>/<ilce>`.
+* When: only on pages that contain the block, shortcode or widget, and only after the site administrator has accepted the box terms.
+* Data: the visitor's browser requests the iframe from derman.life. As with any web request, derman.life receives the visitor's IP address and the browser's Referer header. Derman keeps only the embedding website's domain name and a daily view count; it does not store the page address, the IP address or anything that identifies the visitor. No cookies are set.
+* Terms of use (Turkish): https://derman.life/kutu
+* Privacy policy: https://derman.life/privacy#kutu
+
+Türkçe: Eklenti derman.life hizmetinden içerik gösterir. Kutu yalnız blok / kısa kod / bileşen bulunan sayfalarda ve koşullar kabul edildikten sonra yüklenir. Ziyaretçinin tarayıcısı iframe'i derman.life'tan ister; Derman yalnız sitenin alan adını ve günlük gösterim sayısını tutar, sayfa adresini, IP adresini ya da ziyaretçiyi tanıtan bir bilgiyi saklamaz. Koşullar: https://derman.life/kutu · Gizlilik: https://derman.life/privacy#kutu
+
+== Installation ==
+
+1. Install and activate the plugin.
+2. Settings > Nöbetçi Eczane Kutusu: read the terms and tick the acceptance box.
+3. Add the block, the shortcode or the widget where you want the list.
+
+1. Eklentiyi kurup etkinleştirin.
+2. Ayarlar > Nöbetçi Eczane Kutusu: koşulları okuyup kabul kutusunu işaretleyin.
+3. Bloğu, kısa kodu ya da bileşeni listeyi göstermek istediğiniz yere ekleyin.
+
+== Frequently Asked Questions ==
+
+= Can I change the size or the look of the box? / Kutunun boyutunu ya da görünümünü değiştirebilir miyim? =
+
+No. The terms ask that the box is used as it is, so the plugin has no size or style options.
+Hayır. Koşullar kutunun olduğu gibi kullanılmasını ister; bu yüzden eklentide boyut ya da stil ayarı yoktur.
+
+= Which districts are available? / Hangi ilçeler var? =
+
+The districts listed on derman.life/kutu. Slugs are lowercase without Turkish characters, e.g. `istanbul` / `sariyer`.
+derman.life/kutu sayfasındaki ilçeler. Kısa adlar küçük harf ve Türkçe karaktersizdir, ör. `istanbul` / `sariyer`.
+
+= Does it cost anything? / Ücretli mi? =
+
+No. / Hayır.
+
+= Who do I contact? / Kime yazarım? =
+
+support@derman.life
+
+== Changelog ==
+
+= 1.0.0 =
+* First release: block, shortcode, classic widget, terms acceptance screen.

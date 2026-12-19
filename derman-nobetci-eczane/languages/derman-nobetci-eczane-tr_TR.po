@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Derman Nobetci Eczane Kutusu 1.0.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Derman box settings"
+msgstr "Derman kutusu ayarları"
+
+msgid "The pharmacy duty box is hidden until you accept the box terms."
+msgstr "Nöbetçi eczane kutusu, kutu koşullarını kabul edene kadar gizli."
+
+msgid "Unknown province/district for the pharmacy duty box."
+msgstr "Nöbetçi eczane kutusu için il/ilçe bulunamadı."
+
+msgid "Nöbetçi Eczane Kutusu"
+msgstr "Nöbetçi Eczane Kutusu"
+
+msgid "The box is an iframe served by derman.life. Under the iframe a plain \"Tüm liste →\" link to the full list on derman.life is shown. Both are required by the box terms below."
+msgstr "Kutu, derman.life'tan yüklenen bir iframe'dir. Altında derman.life'taki tam listeye giden düz bir \"Tüm liste →\" bağlantısı gösterilir. İkisi de aşağıdaki kutu koşullarının gereğidir."
+
+msgid "Nothing is shown on your site until you accept the terms."
+msgstr "Koşulları kabul edene kadar sitenizde hiçbir şey gösterilmez."
+
+msgid "I have read and accept the terms above, including the \"Tüm liste →\" link to derman.life shown under the box."
+msgstr "Yukarıdaki koşulları, kutunun altında gösterilen derman.life \"Tüm liste →\" bağlantısı dahil, okudum ve kabul ediyorum."
+
+msgid "Usage"
+msgstr "Kullanım"
+
+msgid "Block: add the \"Nöbetçi Eczane Kutusu\" block and pick a district."
+msgstr "Blok: \"Nöbetçi Eczane Kutusu\" bloğunu ekleyip ilçe seçin."
+
+msgid "Shortcode:"
+msgstr "Kısa kod:"
+
+msgid "Classic widget: Appearance > Widgets > \"Nöbetçi Eczane Kutusu\"."
+msgstr "Klasik bileşen: Görünüm > Bileşenler > \"Nöbetçi Eczane Kutusu\"."
+
+msgid "Province and district slugs are the ones listed on derman.life/kutu (lowercase, no Turkish characters)."
+msgstr "İl ve ilçe kısa adları derman.life/kutu sayfasındakilerdir (küçük harf, Türkçe karaktersiz)."
+
+msgid "Today's on-duty pharmacies for one district, from derman.life."
+msgstr "Bir ilçenin bugünkü nöbetçi eczaneleri, derman.life'tan."
+
+msgid "Province / district"
+msgstr "İl / ilçe"
+
+msgid "— Select —"
+msgstr "— Seçin —"
+
+msgid "District"
+msgstr "İlçe"
+
+msgid "today's list from derman.life is shown on the published page."
+msgstr "derman.life'tan bugünkü liste yayımlanan sayfada gösterilir."
+
+msgid "Pick a province / district."
+msgstr "İl / ilçe seçin."
