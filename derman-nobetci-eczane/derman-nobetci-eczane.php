@@ -23,11 +23,19 @@ define( 'DERMAN_NE_FILE', __FILE__ );
 define( 'DERMAN_NE_DIR', plugin_dir_path( __FILE__ ) );
 
 /*
- * Version of the box terms (kullanım koşulları) the site owner must accept.
- * Bump when https://derman.life/kutu publishes a new "Sürüm"; owners re-accept.
+ * Version of the box terms (kullanım koşulları) shown on the settings page; matches the
+ * "Sürüm" on https://derman.life/kutu. Version 2 only widens the site owner's rights
+ * (plugin sentence in term 2), so an acceptance of Version 1 stays valid: see
+ * derman_ne_terms_accepted(). A future version that narrows rights must drop the old one there.
  */
-define( 'DERMAN_NE_TERMS_VERSION', '1' );
+define( 'DERMAN_NE_TERMS_VERSION', '2' );
 define( 'DERMAN_NE_OPTION', 'derman_ne_terms_accepted' );
+
+/*
+ * Optional "Tüm liste →" link to derman.life under the box. Off by default;
+ * shown only when the site owner ticks it on the settings page.
+ */
+define( 'DERMAN_NE_LINK_OPTION', 'derman_ne_show_link' );
 
 require_once DERMAN_NE_DIR . 'includes/render.php';
 require_once DERMAN_NE_DIR . 'includes/settings.php';

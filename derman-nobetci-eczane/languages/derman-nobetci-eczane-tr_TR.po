@@ -22,14 +22,17 @@ msgstr "Nöbetçi eczane kutusu için il/ilçe bulunamadı."
 msgid "Nöbetçi Eczane Kutusu"
 msgstr "Nöbetçi Eczane Kutusu"
 
-msgid "The box is an iframe served by derman.life. Under the iframe a plain \"Tüm liste →\" link to the full list on derman.life is shown. Both are required by the box terms below."
-msgstr "Kutu, derman.life'tan yüklenen bir iframe'dir. Altında derman.life'taki tam listeye giden düz bir \"Tüm liste →\" bağlantısı gösterilir. İkisi de aşağıdaki kutu koşullarının gereğidir."
+msgid "The box is an iframe served by derman.life. You can also show a plain \"Tüm liste →\" link to the full list on derman.life under the box; it is optional and off by default."
+msgstr "Kutu, derman.life'tan yüklenen bir iframe'dir. İsterseniz kutunun altında derman.life'taki tam listeye giden düz bir \"Tüm liste →\" bağlantısı da gösterebilirsiniz; bu isteğe bağlıdır ve varsayılan olarak kapalıdır."
 
 msgid "Nothing is shown on your site until you accept the terms."
 msgstr "Koşulları kabul edene kadar sitenizde hiçbir şey gösterilmez."
 
-msgid "I have read and accept the terms above, including the \"Tüm liste →\" link to derman.life shown under the box."
-msgstr "Yukarıdaki koşulları, kutunun altında gösterilen derman.life \"Tüm liste →\" bağlantısı dahil, okudum ve kabul ediyorum."
+msgid "I have read and accept the terms above."
+msgstr "Yukarıdaki koşulları okudum ve kabul ediyorum."
+
+msgid "Show the \"Tüm liste →\" link to derman.life under the box."
+msgstr "Kutunun altında derman.life'a giden \"Tüm liste →\" bağlantısını göster."
 
 msgid "Usage"
 msgstr "Kullanım"

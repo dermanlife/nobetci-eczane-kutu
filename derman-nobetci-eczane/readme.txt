@@ -20,9 +20,9 @@ Sitenize seçtiğiniz ilçenin bugünkü nöbetçi eczane listesini ekler. Liste
 * Kısa kod: `[derman_nobetci il="istanbul" ilce="sariyer"]`
 * Klasik bileşen (widget): Görünüm > Bileşenler > "Nöbetçi Eczane Kutusu".
 
-Kutu, derman.life/kutu sayfasındaki kodun aynısını üretir: derman.life'tan yüklenen bir iframe ve altında "Tüm liste →" bağlantısı. Kutu ücretsizdir. Eklenti çerez kullanmaz, izleme ya da harici betik eklemez, sitenizden veri göndermez.
+Kutu, derman.life/kutu sayfasındaki kodu üretir: derman.life'tan yüklenen bir iframe. Kutunun altında derman.life'taki tam listeye giden "Tüm liste →" bağlantısı isteğe bağlıdır, varsayılan olarak kapalıdır; ayarlardan açabilirsiniz. Kutu ücretsizdir. Eklenti çerez kullanmaz, izleme ya da harici betik eklemez, sitenizden veri göndermez.
 
-Kutunun görünmesi için Ayarlar > Nöbetçi Eczane Kutusu sayfasında kutunun kullanım koşullarını okuyup kabul etmeniz gerekir. Kabul edilmeden sitenizde hiçbir şey gösterilmez.
+Kutunun görünmesi için Ayarlar > Nöbetçi Eczane Kutusu sayfasında kutunun kullanım koşullarını okuyup kabul etmeniz gerekir. Kabul edilmeden sitenizde hiçbir şey gösterilmez. "Tüm liste →" bağlantısı ayrı bir seçenektir; kutunun çalışması için gerekmez.
 
 Derman bağımsız bir uygulamadır, eczane değildir; listedeki eczanelerle, eczacı odaları ya da Sağlık Bakanlığı ile bağı yoktur. Nöbet listesini eczacı odaları belirler; gitmeden önce eczaneyi arayın. Acil durumda 112.
 
@@ -34,9 +34,9 @@ Adds today's on-duty pharmacy list for a chosen district in Turkey to your site.
 * Shortcode: `[derman_nobetci il="istanbul" ilce="sariyer"]`
 * Classic widget: Appearance > Widgets > "Nöbetçi Eczane Kutusu".
 
-The plugin outputs the same embed code published on derman.life/kutu: an iframe loaded from derman.life and, under it, a "Tüm liste →" ("Full list") link. The box is free. The plugin sets no cookies, adds no tracking or third-party scripts and sends no data from your site.
+The plugin outputs the embed code published on derman.life/kutu: an iframe loaded from derman.life. A "Tüm liste →" ("Full list") link to derman.life under the box is optional and off by default; you can turn it on in the settings. The box is free. The plugin sets no cookies, adds no tracking or third-party scripts and sends no data from your site.
 
-The box is shown only after you read and accept the box terms on Settings > Nöbetçi Eczane Kutusu. Until then nothing is displayed on your site.
+The box is shown only after you read and accept the box terms on Settings > Nöbetçi Eczane Kutusu. Until then nothing is displayed on your site. The "Tüm liste →" link is a separate option; the box does not need it to work.
 
 Derman is an independent app, not a pharmacy, and has no link to the listed pharmacies, pharmacists' chambers or the Ministry of Health. Duty lists are set by pharmacists' chambers; call the pharmacy before going. In an emergency call 112.
 
@@ -44,10 +44,10 @@ Derman is an independent app, not a pharmacy, and has no link to the listed phar
 
 This plugin embeds content from derman.life, a service run by Derman, to show the on-duty pharmacy list.
 
-* What: an iframe loading `https://derman.life/kutu/<il>/<ilce>`, and a plain link to `https://derman.life/nobetci-eczane/<il>/<ilce>`.
+* What: an iframe loading `https://derman.life/kutu/<il>/<ilce>`, and, only if the site administrator turns it on, a plain link to `https://derman.life/nobetci-eczane/<il>/<ilce>`.
 * When: only on pages that contain the block, shortcode or widget, and only after the site administrator has accepted the box terms.
 * Data: the visitor's browser requests the iframe from derman.life. As with any web request, derman.life receives the visitor's IP address and the browser's Referer header. Derman keeps only the embedding website's domain name and a daily view count; it does not store the page address, the IP address or anything that identifies the visitor. No cookies are set.
-* Terms of use (Turkish): https://derman.life/kutu
+* Terms of use: https://derman.life/kutu (Turkish; English translation in the plugin settings)
 * Privacy policy: https://derman.life/privacy#kutu
 
 Türkçe: Eklenti derman.life hizmetinden içerik gösterir. Kutu yalnız blok / kısa kod / bileşen bulunan sayfalarda ve koşullar kabul edildikten sonra yüklenir. Ziyaretçinin tarayıcısı iframe'i derman.life'tan ister; Derman yalnız sitenin alan adını ve günlük gösterim sayısını tutar, sayfa adresini, IP adresini ya da ziyaretçiyi tanıtan bir bilgiyi saklamaz. Koşullar: https://derman.life/kutu · Gizlilik: https://derman.life/privacy#kutu
@@ -55,11 +55,11 @@ Türkçe: Eklenti derman.life hizmetinden içerik gösterir. Kutu yalnız blok /
 == Installation ==
 
 1. Install and activate the plugin.
-2. Settings > Nöbetçi Eczane Kutusu: read the terms and tick the acceptance box.
+2. Settings > Nöbetçi Eczane Kutusu: read the terms and tick the acceptance box. Optionally, tick the second box to show the "Tüm liste →" link under the box.
 3. Add the block, the shortcode or the widget where you want the list.
 
 1. Eklentiyi kurup etkinleştirin.
-2. Ayarlar > Nöbetçi Eczane Kutusu: koşulları okuyup kabul kutusunu işaretleyin.
+2. Ayarlar > Nöbetçi Eczane Kutusu: koşulları okuyup kabul kutusunu işaretleyin. İsterseniz ikinci kutuyu işaretleyerek kutunun altında "Tüm liste →" bağlantısını gösterin.
 3. Bloğu, kısa kodu ya da bileşeni listeyi göstermek istediğiniz yere ekleyin.
 
 == Frequently Asked Questions ==
@@ -68,6 +68,11 @@ Türkçe: Eklenti derman.life hizmetinden içerik gösterir. Kutu yalnız blok /
 
 No. The terms ask that the box is used as it is, so the plugin has no size or style options.
 Hayır. Koşullar kutunun olduğu gibi kullanılmasını ister; bu yüzden eklentide boyut ya da stil ayarı yoktur.
+
+= Do I have to show the "Tüm liste →" link? / "Tüm liste →" bağlantısını göstermek zorunlu mu? =
+
+No. The link is optional and off by default; the box works without it, and choosing not to show it does not breach the terms.
+Hayır. Bağlantı isteğe bağlıdır ve varsayılan olarak kapalıdır; kutu bağlantısız çalışır, bağlantıyı göstermemek koşullara aykırı değildir.
 
 = Which districts are available? / Hangi ilçeler var? =
 
@@ -85,4 +90,4 @@ support@derman.life
 == Changelog ==
 
 = 1.0.0 =
-* First release: block, shortcode, classic widget, terms acceptance screen.
+* First release: block, shortcode, classic widget, terms acceptance screen (terms Version 2), optional "Tüm liste →" link (off by default).

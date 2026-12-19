@@ -1,7 +1,8 @@
 <?php
 /**
- * Box rendering. The output is the same embed code published on https://derman.life/kutu:
- * an iframe from derman.life plus a plain "Tüm liste →" link outside the iframe.
+ * Box rendering. The output is the embed code published on https://derman.life/kutu:
+ * an iframe from derman.life and, only if the site owner turned it on, a plain
+ * "Tüm liste →" link outside the iframe (off by default).
  * The box terms forbid changing, hiding or shrinking it, so there are no size/style options.
  *
  * @package DermanNobetciEczane
@@ -57,12 +58,31 @@ function derman_ne_districts_for_js() {
 }
 
 /**
- * Whether the site owner accepted the current box terms.
+ * Terms versions whose acceptance is valid. Version 2 only widens the site owner's
+ * rights, so an owner who accepted Version 1 is not asked to accept again.
+ *
+ * @return string[]
+ */
+function derman_ne_valid_terms_versions() {
+	return array( '1', DERMAN_NE_TERMS_VERSION );
+}
+
+/**
+ * Whether the site owner accepted the box terms (current or a still valid earlier version).
  *
  * @return bool
  */
 function derman_ne_terms_accepted() {
-	return DERMAN_NE_TERMS_VERSION === (string) get_option( DERMAN_NE_OPTION, '' );
+	return in_array( (string) get_option( DERMAN_NE_OPTION, '' ), derman_ne_valid_terms_versions(), true );
+}
+
+/**
+ * Whether the site owner chose to show the "Tüm liste →" link under the box. Off by default.
+ *
+ * @return bool
+ */
+function derman_ne_show_link() {
+	return '1' === (string) get_option( DERMAN_NE_LINK_OPTION, '' );
 }
 
 /**
@@ -83,8 +103,8 @@ function derman_ne_admin_hint( $message ) {
 /**
  * Render the box for a district.
  *
- * Nothing is printed for visitors until the site owner has accepted the box terms
- * (which include showing the "Tüm liste →" link) on Settings > Nöbetçi Eczane Kutusu.
+ * Nothing is printed for visitors until the site owner has accepted the box terms on
+ * Settings > Nöbetçi Eczane Kutusu. The "Tüm liste →" link is a separate, optional setting.
  *
  * @param string $il   Province slug.
  * @param string $ilce District slug.
@@ -108,7 +128,7 @@ function derman_ne_render_box( $il, $ilce ) {
 		esc_url( $src ),
 		esc_attr( $title )
 	);
-	$link   = sprintf( '<p><a href="%1$s">Tüm liste →</a></p>', esc_url( $list ) );
+	$link   = derman_ne_show_link() ? "\n" . sprintf( '<p><a href="%1$s">Tüm liste →</a></p>', esc_url( $list ) ) : '';
 
-	return '<div class="derman-ne-box">' . $iframe . "\n" . $link . '</div>';
+	return '<div class="derman-ne-box">' . $iframe . $link . '</div>';
 }

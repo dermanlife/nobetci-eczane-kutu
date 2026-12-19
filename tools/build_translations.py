@@ -17,11 +17,12 @@ TR = {
     "The pharmacy duty box is hidden until you accept the box terms.": "Nöbetçi eczane kutusu, kutu koşullarını kabul edene kadar gizli.",
     "Unknown province/district for the pharmacy duty box.": "Nöbetçi eczane kutusu için il/ilçe bulunamadı.",
     "Nöbetçi Eczane Kutusu": "Nöbetçi Eczane Kutusu",
-    "The box is an iframe served by derman.life. Under the iframe a plain \"Tüm liste →\" link to the full list on derman.life is shown. Both are required by the box terms below.":
-        "Kutu, derman.life'tan yüklenen bir iframe'dir. Altında derman.life'taki tam listeye giden düz bir \"Tüm liste →\" bağlantısı gösterilir. İkisi de aşağıdaki kutu koşullarının gereğidir.",
+    "The box is an iframe served by derman.life. You can also show a plain \"Tüm liste →\" link to the full list on derman.life under the box; it is optional and off by default.":
+        "Kutu, derman.life'tan yüklenen bir iframe'dir. İsterseniz kutunun altında derman.life'taki tam listeye giden düz bir \"Tüm liste →\" bağlantısı da gösterebilirsiniz; bu isteğe bağlıdır ve varsayılan olarak kapalıdır.",
     "Nothing is shown on your site until you accept the terms.": "Koşulları kabul edene kadar sitenizde hiçbir şey gösterilmez.",
-    "I have read and accept the terms above, including the \"Tüm liste →\" link to derman.life shown under the box.":
-        "Yukarıdaki koşulları, kutunun altında gösterilen derman.life \"Tüm liste →\" bağlantısı dahil, okudum ve kabul ediyorum.",
+    "I have read and accept the terms above.": "Yukarıdaki koşulları okudum ve kabul ediyorum.",
+    "Show the \"Tüm liste →\" link to derman.life under the box.":
+        "Kutunun altında derman.life'a giden \"Tüm liste →\" bağlantısını göster.",
     "Usage": "Kullanım",
     "Block: add the \"Nöbetçi Eczane Kutusu\" block and pick a district.": "Blok: \"Nöbetçi Eczane Kutusu\" bloğunu ekleyip ilçe seçin.",
     "Shortcode:": "Kısa kod:",
