@@ -53,6 +53,7 @@ $r = file_get_contents( DERMAN_NE_DIR . 'readme.txt' );
 ok( ! preg_match( '/veri göndermez|sends no data/u', $r ), 'readme: no "sends no data" claim' );
 $d = substr( $r, 0, strpos( $r, '== External services ==' ) );
 ok( false !== strpos( $d, 'sends its IP address and Referer header' ) && false !== strpos( $d, 'IP adresini ve Referer başlığını iletir' ), 'readme: Description discloses the connection, EN + TR' );
+ok( 2 === substr_count( $r, 'part of the box' ) && 2 === substr_count( $r, 'kutunun parçasıdır' ), 'readme: links inside the box disclosed, EN + TR' );
 $h = get_file_data( DERMAN_NE_FILE, array( 'v' => 'Version', 'dp' => 'Domain Path' ) );
 $asset = include DERMAN_NE_DIR . 'blocks/nobetci/index.asset.php';
 ok( DERMAN_NE_VERSION === $h['v'] && $asset['version'] === $h['v'] && false !== strpos( $r, 'Stable tag: ' . $h['v'] . "\n" ) && '' === $h['dp'], 'versions match, no Domain Path' );

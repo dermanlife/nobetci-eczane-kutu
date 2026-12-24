@@ -32,7 +32,7 @@ Kendi ilçenizin kodunu [derman.life/kutu](https://derman.life/kutu) sayfasında
 ### Kurallar
 
 - Kodu sitenize ekleyerek [derman.life/kutu](https://derman.life/kutu) sayfasındaki **kullanım koşullarını** kabul etmiş olursunuz.
-- Kutuyu ve altındaki "Tüm liste →" bağlantısını değiştirmeyin, gizlemeyin, küçültmeyin.
+- Kutuyu ve altındaki "Tüm liste →" bağlantısını değiştirmeyin, gizlemeyin, küçültmeyin. WordPress eklentisinde alttaki bağlantı isteğe bağlıdır; göstermemek koşullara aykırı değildir.
 - Kutu çerez kullanmaz, izleme betiği yoktur. Ayrıntı: [derman.life/privacy#kutu](https://derman.life/privacy#kutu).
 - Ham veri, JSON ya da API sunulmaz; kutu yalnız gösterimdir.
 
@@ -72,7 +72,7 @@ Get the code for your district from [derman.life/kutu](https://derman.life/kutu)
 ### Rules
 
 - By adding the code to your site you accept the **terms of use** (in Turkish) on [derman.life/kutu](https://derman.life/kutu).
-- Do not change, hide or shrink the box or the "Tüm liste →" ("Full list") link under it.
+- Do not change, hide or shrink the box or the "Tüm liste →" ("Full list") link under it. In the WordPress plugin the link under the box is optional; not showing it does not breach the terms.
 - No cookies, no tracking scripts. Details: [derman.life/privacy#kutu](https://derman.life/privacy#kutu).
 - No raw data, JSON or API is offered; the box is display only.
 
