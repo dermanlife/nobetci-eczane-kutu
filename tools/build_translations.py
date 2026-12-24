@@ -1,15 +1,14 @@
-"""Build tr_TR .po/.mo (PHP) and JED .json (block editor) from the table below.
+"""Build the tr_TR .po from the table below, for import on translate.wordpress.org.
+
+It is kept outside the plugin folder: the plugin package ships no translation files.
 
 Usage: python tools/build_translations.py
 """
-import hashlib
-import json
-import struct
 from pathlib import Path
 
 DOMAIN = "derman-nobetci-eczane"
-ROOT = Path(__file__).resolve().parent.parent / DOMAIN
-LANG = ROOT / "languages"
+ROOT = Path(__file__).resolve().parent.parent
+LANG = ROOT / "translations"
 
 TR = {
     "Settings": "Ayarlar",
@@ -36,9 +35,7 @@ TR = {
     "today's list from derman.life is shown on the published page.": "derman.life'tan bugünkü liste yayımlanan sayfada gösterilir.",
     "Pick a province / district.": "İl / ilçe seçin.",
 }
-JS_KEYS = ["— Select —", "Province / district", "District", "Nöbetçi Eczane Kutusu",
-           "today's list from derman.life is shown on the published page.", "Pick a province / district."]
-HEADER = ("Project-Id-Version: Derman Nobetci Eczane Kutusu 1.0.0\nLanguage: tr_TR\nMIME-Version: 1.0\n"
+HEADER = ("Project-Id-Version: Derman Nobetci Eczane Kutusu 1.0.1\nLanguage: tr_TR\nMIME-Version: 1.0\n"
           "Content-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\n")
 
 
@@ -54,39 +51,7 @@ def write_po():
     (LANG / f"{DOMAIN}-tr_TR.po").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
 
 
-def write_mo():
-    entries = sorted([("", HEADER)] + list(TR.items()))
-    ids = [k.encode() for k, _ in entries]
-    strs = [v.encode() for _, v in entries]
-    n = len(entries)
-    o_start = 7 * 4
-    t_start = o_start + n * 8
-    data_start = t_start + n * 8
-    offsets, blob = [], b""
-    for s in ids:
-        offsets.append((len(s), data_start + len(blob)))
-        blob += s + b"\0"
-    t_offsets = []
-    for s in strs:
-        t_offsets.append((len(s), data_start + len(blob)))
-        blob += s + b"\0"
-    head = struct.pack("<7I", 0x950412DE, 0, n, o_start, t_start, 0, 0)
-    table = b"".join(struct.pack("<2I", *x) for x in offsets) + b"".join(struct.pack("<2I", *x) for x in t_offsets)
-    (LANG / f"{DOMAIN}-tr_TR.mo").write_bytes(head + table + blob)
-
-
-def write_json():
-    md5 = hashlib.md5(b"blocks/nobetci/index.js").hexdigest()
-    msgs = {"": {"domain": "messages", "lang": "tr_TR", "plural-forms": "nplurals=2; plural=(n > 1);"}}
-    for k in JS_KEYS:
-        msgs[k] = [TR[k]]
-    doc = {"domain": "messages", "locale_data": {"messages": msgs}}
-    (LANG / f"{DOMAIN}-tr_TR-{md5}.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
-
-
 if __name__ == "__main__":
     LANG.mkdir(exist_ok=True)
     write_po()
-    write_mo()
-    write_json()
     print("ok", len(TR), "strings")

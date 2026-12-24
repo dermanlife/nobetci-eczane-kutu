@@ -4,7 +4,7 @@ Tags: nöbetçi eczane, eczane, pharmacy, turkey, widget
 Requires at least: 6.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,9 @@ Sitenize seçtiğiniz ilçenin bugünkü nöbetçi eczane listesini ekler. Liste
 * Kısa kod: `[derman_nobetci il="istanbul" ilce="sariyer"]`
 * Klasik bileşen (widget): Görünüm > Bileşenler > "Nöbetçi Eczane Kutusu".
 
-Kutu, derman.life/kutu sayfasındaki kodu üretir: derman.life'tan yüklenen bir iframe. Kutunun altında derman.life'taki tam listeye giden "Tüm liste →" bağlantısı isteğe bağlıdır, varsayılan olarak kapalıdır; ayarlardan açabilirsiniz. Kutu ücretsizdir. Eklenti çerez kullanmaz, izleme ya da harici betik eklemez, sitenizden veri göndermez.
+Kutu, derman.life/kutu sayfasındaki kodu üretir: derman.life'tan yüklenen bir iframe. Kutunun altında derman.life'taki tam listeye giden "Tüm liste →" bağlantısı isteğe bağlıdır, varsayılan olarak kapalıdır; ayarlardan açabilirsiniz. Kutu ücretsizdir. Eklenti çerez kullanmaz ve sayfalarınıza betik eklemez.
+
+Kutu bir üçüncü taraf hizmetinden (derman.life) yüklenir: kutunun bulunduğu sayfa açıldığında ziyaretçinin tarayıcısı derman.life'a bağlanır ve her web isteğinde olduğu gibi IP adresini ve Referer başlığını iletir. Derman bunlardan yalnız sitenizin alan adını ve günlük gösterim sayısını tutar. Ayrıntı aşağıdaki "External services" bölümündedir.
 
 Kutunun görünmesi için Ayarlar > Nöbetçi Eczane Kutusu sayfasında kutunun kullanım koşullarını okuyup kabul etmeniz gerekir. Kabul edilmeden sitenizde hiçbir şey gösterilmez. "Tüm liste →" bağlantısı ayrı bir seçenektir; kutunun çalışması için gerekmez.
 
@@ -34,7 +36,9 @@ Adds today's on-duty pharmacy list for a chosen district in Turkey to your site.
 * Shortcode: `[derman_nobetci il="istanbul" ilce="sariyer"]`
 * Classic widget: Appearance > Widgets > "Nöbetçi Eczane Kutusu".
 
-The plugin outputs the embed code published on derman.life/kutu: an iframe loaded from derman.life. A "Tüm liste →" ("Full list") link to derman.life under the box is optional and off by default; you can turn it on in the settings. The box is free. The plugin sets no cookies, adds no tracking or third-party scripts and sends no data from your site.
+The plugin outputs the embed code published on derman.life/kutu: an iframe loaded from derman.life. A "Tüm liste →" ("Full list") link to derman.life under the box is optional and off by default; you can turn it on in the settings. The box is free. The plugin sets no cookies and adds no scripts to your pages.
+
+The box is loaded from a third-party service (derman.life): when a page with the box is opened, the visitor's browser connects to derman.life and, as with any web request, sends its IP address and Referer header. Of these, Derman keeps only your site's domain name and a daily view count. See "External services" below for details.
 
 The box is shown only after you read and accept the box terms on Settings > Nöbetçi Eczane Kutusu. Until then nothing is displayed on your site. The "Tüm liste →" link is a separate option; the box does not need it to work.
 
@@ -50,7 +54,7 @@ This plugin embeds content from derman.life, a service run by Derman, to show th
 * Terms of use: https://derman.life/kutu (Turkish; English translation in the plugin settings)
 * Privacy policy: https://derman.life/privacy#kutu
 
-Türkçe: Eklenti derman.life hizmetinden içerik gösterir. Kutu yalnız blok / kısa kod / bileşen bulunan sayfalarda ve koşullar kabul edildikten sonra yüklenir. Ziyaretçinin tarayıcısı iframe'i derman.life'tan ister; Derman yalnız sitenin alan adını ve günlük gösterim sayısını tutar, sayfa adresini, IP adresini ya da ziyaretçiyi tanıtan bir bilgiyi saklamaz. Koşullar: https://derman.life/kutu · Gizlilik: https://derman.life/privacy#kutu
+Türkçe: Eklenti derman.life hizmetinden içerik gösterir. Kutu yalnız blok / kısa kod / bileşen bulunan sayfalarda ve koşullar kabul edildikten sonra yüklenir. Ziyaretçinin tarayıcısı iframe'i derman.life'tan ister; derman.life bu istekle ziyaretçinin IP adresini ve Referer başlığını alır. Derman yalnız sitenin alan adını ve günlük gösterim sayısını tutar, sayfa adresini, IP adresini ya da ziyaretçiyi tanıtan bir bilgiyi saklamaz. Koşullar: https://derman.life/kutu · Gizlilik: https://derman.life/privacy#kutu
 
 == Installation ==
 
@@ -88,6 +92,10 @@ No. / Hayır.
 support@derman.life
 
 == Changelog ==
+
+= 1.0.1 =
+* Readme: clearer description of the connection to derman.life.
+* Translations are now handled by translate.wordpress.org.
 
 = 1.0.0 =
 * First release: block, shortcode, classic widget, terms acceptance screen (terms Version 2), optional "Tüm liste →" link (off by default).

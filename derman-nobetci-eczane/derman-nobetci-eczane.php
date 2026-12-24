@@ -3,7 +3,7 @@
  * Plugin Name:       Derman Nöbetçi Eczane Kutusu
  * Plugin URI:        https://derman.life/kutu
  * Description:       Shows today's on-duty pharmacy list (nöbetçi eczaneler) for a Turkish district, served by derman.life. Shortcode, block and widget. No cookies, no tracking scripts.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.1
  * Requires PHP:      7.4
  * Author:            Derman
@@ -11,14 +11,13 @@
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       derman-nobetci-eczane
- * Domain Path:       /languages
  *
  * @package DermanNobetciEczane
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'DERMAN_NE_VERSION', '1.0.0' );
+define( 'DERMAN_NE_VERSION', '1.0.1' );
 define( 'DERMAN_NE_FILE', __FILE__ );
 define( 'DERMAN_NE_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -60,7 +59,7 @@ function derman_ne_init() {
 		'window.dermanNeDistricts = ' . wp_json_encode( derman_ne_districts_for_js() ) . ';',
 		'before'
 	);
-	wp_set_script_translations( 'derman-ne-block-editor', 'derman-nobetci-eczane', DERMAN_NE_DIR . 'languages' );
+	wp_set_script_translations( 'derman-ne-block-editor', 'derman-nobetci-eczane' );
 
 	register_block_type(
 		DERMAN_NE_DIR . 'blocks/nobetci',
